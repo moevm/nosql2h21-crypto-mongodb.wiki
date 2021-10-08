@@ -1,0 +1,1 @@
+<img src="https://github.com/moevm/nosql2h21-crypto-mongodb/Design.PNG"> </img>
