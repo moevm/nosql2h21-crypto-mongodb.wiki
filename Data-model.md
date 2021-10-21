@@ -46,6 +46,7 @@
     * volume_1mth_usd - тип Double **V = 8b**
     * price_usd: Double - тип Double **V = 8b**   
 
+    * time - тип Date **V = 8b**
     * asset_id_base – тип String **V = 5b**
     * asset_id_quote – тип String **V = 5b**
     * rate: Double - тип Double **V = 8b**
