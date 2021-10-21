@@ -59,7 +59,6 @@
 ## Запросы
 * Запрос на добавление криптовалюты:
 `
-
 db.currency.insertOne(new Document(Map.of("_id", _id,
 "asset_id", asset_id,
 "name", name,
