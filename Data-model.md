@@ -43,7 +43,7 @@
     * data_symbols_count - тип Int **V = 4b**
     * volume_1hrs_usd - тип Double **V = 8b**
     * volume_1day_usd - тип Double **V = 8b**
-    * volume_1mth_usd - тип Double V = 8b
+    * volume_1mth_usd - тип Double **V = 8b**
     * price_usd: Double - тип Double **V = 8b**   
 
     * asset_id_base – тип String **V = 5b**
