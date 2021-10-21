@@ -212,9 +212,40 @@ currency.find(new Document("history", new Document("date", new Document("$regex"
 Средний объем данных для хранения одной криптовалюты V = 3360b.
 ## Запросы
 * Запрос на добавление криптовалюты:
+'''
+INSERT currnecy(_id, asset_id, name, type_is_crypto, data_start, data_start, data_quot_start, data_quot_end
+, data_orderbook_start, data_trade_start, data_trade_end, data_symbols_count, volume_1hrs_usd,
+volume_1day_usd, volume_1mth_usd, price_usd)
+	VALUES (_id1, asset_id1, name1, type_is_crypto1, data_start1, data_start1, data_quot_start1, data_quot_end1
+, data_orderbook_start1, data_trade_start1, data_trade_end1, data_symbols_count1, volume_1hrs_usd1,
+volume_1day_usd1, volume_1mth_usd1, price_usd1)
+'''
 * Запрос об обновлении данных о криптовалюте:
+'''
+UPDATE currency SET 
+_id = _id1, asset_id = asset_id1, name = name1, type_is_crypto = type_is_crypto1, data_start = data_start1,
+data_quot_start = data_orderbook_start1, data_trade_end = data_quot_end1, data_orderbook_start = data_orderbook_start1,
+data_trade_start = data_trade_start1, data_trade_end = data_trade_end1, data_symbols_count = data_symbols_count1,
+volume_1hrs_usd = volume_1hrs_usd1, volume_1day_usd = volume_1day_usd1, volume_1mth_usd = volume_1mth_usd1,
+price_usd = price_usd1
+'''
 * Запрос о добавлении информации о курсах валюты:
+'''
+INSERT INTO history (time, asset_id_base, asset_id_base, asset_id_qout, rate)
+SELECT time, asset_id_base, asset_id_base, asset_id_qout, rate
+'''
 * Запрос для поиска валюты по её id:
+'''
+SELECT * FROM currency WHERE _id = _id1;
+
+'''
 * Запрос для поиска валюты по её assert_id:
+'''
+SELECT * FROM currency WHERE assert_id = assert_id1;
+'''
 * Запрос для получения курса валюты по заданному времени:
+'''
+SELECT * FROM rate
+WHERE Date == "data"
+'''
 # Сравнение моделей
