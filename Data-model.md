@@ -121,6 +121,19 @@ BasicDBObject searchQuery = new BasicDBObject().append("_id", _id,
 currency.update(searchQuery, newData);
 ```
 * Запрос о добавлении информации о курсах валюты:
+```
+BasicDBObject newDocument = new BasicDBObject();
+
+newDocument.append("$set", new BasicDBObject().append("history", new Document(Map.of(
+"time", time,
+"asset_id_base", asset_id_base,
+"asset_id_qout", asset_id_quot,
+"rate", rate))));
+			
+BasicDBObject searchQuery = new BasicDBObject().append("_id", old_id);
+
+currency.update(searchQuery, newDocument);
+```
 * Запрос для поиска валюты по её id:
 ```
 db.currency.find_one({'_id': node})
