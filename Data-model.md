@@ -29,10 +29,11 @@
 ## Оценка объема
 ## Запросы
 * Запрос на добавление криптовалюты:
-
-`db.insertOne(new Document(Map.of("_id", new ObjectId(),
+`
+db.insertOne(new Document(Map.of("_id", new ObjectId(),
         "task", "Drink some coffee", "dateCreated", LocalDateTime.now(),
-        "done", false)));`
+        "done", false)));
+`
 * Запрос об обновлении данных о криптовалюте:
 * Запрос для поиска валюты по её id:
 * Запрос для поиска валюты по её assert_id:
