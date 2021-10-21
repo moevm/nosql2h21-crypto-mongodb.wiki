@@ -27,6 +27,31 @@
         * asset_id_quot - идентификатор актива котировки обменного курса
         * rate - курс валюты на заданное время
 ## Оценка объема
+* Коллекция "Currency"
+    *_id - тип Int64 **V = 8b**
+    *Asset_id – тип String **V = 5b**
+    *name – тип String **V = 5b**
+    *type_is_crypto – тип Int **V = 4b**
+    *data_start - тип Date **V = 8b**
+    *data_end - тип Date **V = 8b**
+    *data_quot_start - тип Date **V = 8b**
+    *data_quot_end- тип Date **V = 8b**
+    *data_orderbook_start - тип Date **V = 8b**
+    *data_orderbook_end - тип Date **V = 8b**
+    *data_trade_start - тип Date **V = 8b**
+    *data_trade_end - тип Date **V = 8b**
+    *data_symbols_count - тип Int **V = 4b**
+    *volume_1hrs_usd - тип Double **V = 8b**
+    *volume_1day_usd - тип Double **V = 8b**
+    *volume_1mth_usd - тип Double V = 8b
+    *price_usd: Double - тип Double **V = 8b**
+
+    *asset_id_base – тип String **V = 5b**
+    *asset_id_quote – тип String **V = 5b**
+    *rate: Double - тип Double **V = 8b**
+Средний объем V = 148b.
+
+
 ## Запросы
 * Запрос на добавление криптовалюты:
 `
