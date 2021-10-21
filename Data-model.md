@@ -49,6 +49,7 @@
     * asset_id_base – тип String **V = 5b**
     * asset_id_quote – тип String **V = 5b**
     * rate: Double - тип Double **V = 8b**
+
 Средний объем V = 148b.
 
 
