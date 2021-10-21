@@ -140,6 +140,10 @@ db.currency.find_one({'assert_id': node})
 Средний объем данных для хранения одной криптовалюты V = 3360.
 ## Запросы
 * Запрос на добавление криптовалюты:
+`
+Bson filter = Filters.eq(MongoConfig.MONGO_ID, mongoObj.getDocument().getObjectId(MongoConfig.MONGO_ID));
+UpdateResult result = collection.updateOne(filter, new Document(MongoConfig.$SET, document));
+`
 * Запрос об обновлении данных о криптовалюте:
 * Запрос для поиска валюты по её id:
 * Запрос для поиска валюты по её assert_id:
