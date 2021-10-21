@@ -81,6 +81,7 @@ db.currency.insertOne(new Document(Map.of(
 * Запрос об обновлении данных о криптовалюте:
 ```
 BasicDBObject newData = new BasicDBObject();
+
 newData.put("_id", new_id,
 "asset_id", newasset_id,
 "name", newname,
@@ -98,6 +99,7 @@ newData.put("_id", new_id,
 "volume_1day_usd", newvolume_1day_usd,
 "volume_1mth_usd", newvolume_1mth_usd,
 "price_usd", newprice_usd);
+
 BasicDBObject searchQuery = new BasicDBObject().append("_id", _id,
 "asset_id", asset_id,
 "name", name,
@@ -115,6 +117,7 @@ BasicDBObject searchQuery = new BasicDBObject().append("_id", _id,
 "volume_1day_usd", volume_1day_usd,
 "volume_1mth_usd", volume_1mth_usd,
 "price_usd", price_usd);
+
 currency.update(searchQuery, newData);
 ```
 * Запрос для поиска валюты по её id:
