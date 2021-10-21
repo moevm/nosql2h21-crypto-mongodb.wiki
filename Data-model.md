@@ -1,5 +1,6 @@
 # Описание нереляционной модели данных
 ## Графическое представление
+<img src="https://github.com/moevm/nosql2h21-crypto-mongodb/blob/main/DataModelNosql.PNG"> </img>
 ## Подробное описание
 ## Оценка объема
 ## Запросы
