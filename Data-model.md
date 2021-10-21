@@ -240,7 +240,6 @@ INSERT INTO rate (history_id, time, asset_id_base, asset_id_base, asset_id_qout,
 * Запрос для поиска валюты по её id:
 ```
 SELECT * FROM currency WHERE _id = _id1;
-
 ```
 * Запрос для поиска валюты по её assert_id:
 ```
@@ -248,7 +247,13 @@ SELECT * FROM currency WHERE assert_id = assert_id1;
 ```
 * Запрос для получения курса валюты по заданному времени:
 ```
-SELECT * FROM rate
-WHERE Date == "data"
+SELECT * 
+FROM currency
+INNER JOIN history 
+    ON currency.history = history.rate
+INNER JOIN rate
+    ON history.history_id = rate.history_id
+WHERE currency._id = %id%
+    AND   rate.date = %date%
 ```
 # Сравнение моделей
