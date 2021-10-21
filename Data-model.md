@@ -59,6 +59,7 @@
 ## Запросы
 * Запрос на добавление криптовалюты:
 `
+
 db.currency.insertOne(new Document(Map.of("_id", new ObjectId(),
         "task", "Drink some coffee", "dateCreated", LocalDateTime.now(),
         "done", false)));
