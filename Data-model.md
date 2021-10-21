@@ -231,8 +231,10 @@ price_usd = price_usd1
 ```
 * Запрос о добавлении информации о курсах валюты:
 ```
+INSERT INTO currency (time, asset_id_base, asset_id_base, asset_id_qout, rate)
+	VALUES time, asset_id_base, asset_id_base, asset_id_qout, rate
 INSERT INTO history (time, asset_id_base, asset_id_base, asset_id_qout, rate)
-SELECT time, asset_id_base, asset_id_base, asset_id_qout, rate
+	SELVALUE time, asset_id_base, asset_id_base, asset_id_qout, rate
 ```
 * Запрос для поиска валюты по её id:
 ```
