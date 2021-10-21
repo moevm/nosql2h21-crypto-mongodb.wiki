@@ -79,6 +79,9 @@ db.currency.insertOne(new Document(Map.of("_id", _id,
 "price_usd", price_usd)));
 `
 * Запрос об обновлении данных о криптовалюте:
+`
+UpdateResult result = collection.updateOne(new Document(MongoConfig.$SET, document));
+`
 * Запрос для поиска валюты по её id:
 `
 db.currency.find_one({'_id': node})
@@ -155,9 +158,6 @@ db.currency.find_one({'assert_id': node})
 ## Запросы
 * Запрос на добавление криптовалюты:
 * Запрос об обновлении данных о криптовалюте:
-`
-UpdateResult result = collection.updateOne(new Document(MongoConfig.$SET, document));
-`
 * Запрос для поиска валюты по её id:
 * Запрос для поиска валюты по её assert_id:
 * Запрос для получения курса валюты по заданному времени:
