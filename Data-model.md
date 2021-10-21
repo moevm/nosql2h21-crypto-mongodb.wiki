@@ -59,7 +59,8 @@
 ## Запросы
 * Запрос на добавление криптовалюты:
 ```
-db.currency.insertOne(new Document(Map.of("_id", _id,
+db.currency.insertOne(new Document(Map.of(
+"_id", _id,
 "asset_id", asset_id,
 "name", name,
 "type_is_crypto", type_is_crypto,
@@ -79,7 +80,42 @@ db.currency.insertOne(new Document(Map.of("_id", _id,
 ```
 * Запрос об обновлении данных о криптовалюте:
 ```
-UpdateResult result = collection.updateOne(new Document(MongoConfig.$SET, document));
+BasicDBObject newData = new BasicDBObject();
+newData.put("_id", new_id,
+"asset_id", newasset_id,
+"name", newname,
+"type_is_crypto", newtype_is_crypto,
+"data_start", newdata_start,
+"data_end", newdata_end,
+"data_quot_start", newdata_quot_start,
+"data_quot_end", newdata_quot_end,
+"data_orderbook_start", newdata_orderbook_start,
+"data_orderbook_end", newdata_orderbook_end,
+"data_trade_start", newdata_trade_start,
+"data_trade_end", newdata_trade_end,
+"data_symbols_count", newdata_symbols_count,
+"volume_1hrs_usd", newvolume_1hrs_usd,
+"volume_1day_usd", newvolume_1day_usd,
+"volume_1mth_usd", newvolume_1mth_usd,
+"price_usd", newprice_usd);
+BasicDBObject searchQuery = new BasicDBObject().append("_id", _id,
+"asset_id", asset_id,
+"name", name,
+"type_is_crypto", type_is_crypto,
+"data_start", data_start,
+"data_end", data_end,
+"data_quot_start", data_quot_start,
+"data_quot_end", data_quot_end,
+"data_orderbook_start", data_orderbook_start,
+"data_orderbook_end", data_orderbook_end,
+"data_trade_start", data_trade_start,
+"data_trade_end", data_trade_end,
+"data_symbols_count", data_symbols_count,
+"volume_1hrs_usd", volume_1hrs_usd,
+"volume_1day_usd", volume_1day_usd,
+"volume_1mth_usd", volume_1mth_usd,
+"price_usd", price_usd);
+currency.update(searchQuery, newData);
 ```
 * Запрос для поиска валюты по её id:
 ```
