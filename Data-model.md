@@ -9,6 +9,7 @@
 ## Запросы
 # Аналогичная реляционная модель
 ## Графическое представление
+<img src="https://github.com/moevm/nosql2h21-crypto-mongodb/blob/main/DataModelSql.png"> </img>
 ## Подробное описание
 ## Оценка объема
 ## Запросы
