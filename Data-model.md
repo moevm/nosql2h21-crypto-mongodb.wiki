@@ -4,28 +4,28 @@
 ## Подробное описание
 БД содержит коллекцию "Currency"
 * _id - уникальный идентификатор криптовалюты
-* asset_id - сокращенное наименование валюты
+* asset_id - идентификатор криптовалюты в CoinApi
 * name - полное наименование криптовалюты
 * type_is_crypto - является ли валюта криптовалютой
-* data_start - 
-* data_end - 
-* data_quot_start - 
-* data_quot_end - 
-* data_orderbook_start -
-* data_orderbook_end - 
-* data_trade_start -
-* data_trade_end - 
-* data_symbols_count - 
-* volume_1hrs_usd -
-* volume_1day_usd -
-* volume_1mth_usd -
-* price_usd - 
-* history -
-    * rate - 
-        * time -
-        * asset_id_base - 
-        * asset_id_quot - 
-        * rate - 
+* data_start - с какой даты начинаются данные
+* data_end - на какой дате заканчиваются данные
+* data_quot_start - дата и время первого предложения
+* data_quot_end - дата и время последнего предложения
+* data_orderbook_start - дата и время для первой книги заказов
+* data_orderbook_end - дата и время для последней книги заказов
+* data_trade_start - дата и время первой сделки
+* data_trade_end - дата и время первой сделки
+* data_symbols_count - дата и время последней сделки 
+* volume_1hrs_usd - сумма объема в долларах США в течение 1 часа 
+* volume_1day_usd - сумма объема в долларах США в течение 1 дня 
+* volume_1mth_usd - сумма объема в долларах США в течение 1 дня 
+* price_usd - текущая цена в долларах США
+* history - история курса валюты 
+    * rate - курс валюты
+        * time - время
+        * asset_id_base - идентификатор базового актива обменного курса
+        * asset_id_quot - идентификатор актива котировки обменного курса
+        * rate - курс валюты на заданное время
 ## Оценка объема
 ## Запросы
 # Аналогичная реляционная модель
