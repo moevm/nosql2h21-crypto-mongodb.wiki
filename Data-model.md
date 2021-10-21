@@ -60,9 +60,23 @@
 * Запрос на добавление криптовалюты:
 `
 
-db.currency.insertOne(new Document(Map.of("_id", new ObjectId(),
-        "task", "Drink some coffee", "dateCreated", LocalDateTime.now(),
-        "done", false)));
+db.currency.insertOne(new Document(Map.of("_id", _id,
+"asset_id", asset_id,
+"name", name,
+"type_is_crypto", type_is_crypto,
+"data_start", data_start,
+"data_end", data_end,
+"data_quot_start", data_quot_start,
+"data_quot_end", data_quot_end,
+"data_orderbook_start", data_orderbook_start,
+"data_orderbook_end", data_orderbook_end,
+"data_trade_start", data_trade_start,
+"data_trade_end", data_trade_end,
+"data_symbols_count", data_symbols_count,
+"volume_1hrs_usd", volume_1hrs_usd,
+"volume_1day_usd", volume_1day_usd,
+"volume_1mth_usd", volume_1mth_usd,
+"price_usd", price_usd)));
 `
 * Запрос об обновлении данных о криптовалюте:
 * Запрос для поиска валюты по её id:
