@@ -58,7 +58,7 @@
 
 ## Запросы
 * Запрос на добавление криптовалюты:
-`
+```
 db.currency.insertOne(new Document(Map.of("_id", _id,
 "asset_id", asset_id,
 "name", name,
@@ -76,19 +76,19 @@ db.currency.insertOne(new Document(Map.of("_id", _id,
 "volume_1day_usd", volume_1day_usd,
 "volume_1mth_usd", volume_1mth_usd,
 "price_usd", price_usd)));
-`
+```
 * Запрос об обновлении данных о криптовалюте:
-`
+```
 UpdateResult result = collection.updateOne(new Document(MongoConfig.$SET, document));
-`
+```
 * Запрос для поиска валюты по её id:
-`
+```
 db.currency.find_one({'_id': node})
-`
+```
 * Запрос для поиска валюты по её assert_id:
-`
+```
 db.currency.find_one({'assert_id': node})
-`
+```
 * Запрос для получения курса валюты по заданному времени:
 # Аналогичная реляционная модель
 ## Графическое представление
