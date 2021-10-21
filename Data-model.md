@@ -28,27 +28,27 @@
         * rate - курс валюты на заданное время
 ## Оценка объема
 * Коллекция "Currency"
-    *_id - тип Int64 **V = 8b**
-    *Asset_id – тип String **V = 5b**
-    *name – тип String **V = 5b**
-    *type_is_crypto – тип Int **V = 4b**
-    *data_start - тип Date **V = 8b**
-    *data_end - тип Date **V = 8b**
-    *data_quot_start - тип Date **V = 8b**
-    *data_quot_end- тип Date **V = 8b**
-    *data_orderbook_start - тип Date **V = 8b**
-    *data_orderbook_end - тип Date **V = 8b**
-    *data_trade_start - тип Date **V = 8b**
-    *data_trade_end - тип Date **V = 8b**
-    *data_symbols_count - тип Int **V = 4b**
-    *volume_1hrs_usd - тип Double **V = 8b**
-    *volume_1day_usd - тип Double **V = 8b**
-    *volume_1mth_usd - тип Double V = 8b
-    *price_usd: Double - тип Double **V = 8b**
+    * _id - тип Int64 **V = 8b**
+    * Asset_id – тип String **V = 5b**
+    * name – тип String **V = 5b**
+    * type_is_crypto – тип Int **V = 4b**
+    * data_start - тип Date **V = 8b**
+    * data_end - тип Date **V = 8b**
+    * data_quot_start - тип Date **V = 8b**
+    * data_quot_end- тип Date **V = 8b**
+    * data_orderbook_start - тип Date **V = 8b**
+    * data_orderbook_end - тип Date **V = 8b**
+    * data_trade_start - тип Date **V = 8b**
+    * data_trade_end - тип Date **V = 8b**
+    * data_symbols_count - тип Int **V = 4b**
+    * volume_1hrs_usd - тип Double **V = 8b**
+    * volume_1day_usd - тип Double **V = 8b**
+    * volume_1mth_usd - тип Double V = 8b
+    * price_usd: Double - тип Double **V = 8b**   
 
-    *asset_id_base – тип String **V = 5b**
-    *asset_id_quote – тип String **V = 5b**
-    *rate: Double - тип Double **V = 8b**
+    * asset_id_base – тип String **V = 5b**
+    * asset_id_quote – тип String **V = 5b**
+    * rate: Double - тип Double **V = 8b**
 Средний объем V = 148b.
 
 
@@ -74,31 +74,31 @@ db.currency.find_one({'assert_id': node})
 <img src="https://github.com/moevm/nosql2h21-crypto-mongodb/blob/main/DataModelSql.png"> </img>
 ## Подробное описание
 БД содержит таблицу "Currency"
-* _id - уникальный идентификатор криптовалюты
-* asset_id - идентификатор криптовалюты в CoinApi
-* name - полное наименование криптовалюты
-* type_is_crypto - является ли валюта криптовалютой
-* data_start - с какой даты начинаются данные
-* data_end - на какой дате заканчиваются данные
-* data_quot_start - дата и время первого предложения
-* data_quot_end - дата и время последнего предложения
-* data_orderbook_start - дата и время для первой книги заказов
-* data_orderbook_end - дата и время для последней книги заказов
-* data_trade_start - дата и время первой сделки
-* data_trade_end - дата и время первой сделки
-* data_symbols_count - дата и время последней сделки 
-* volume_1hrs_usd - сумма объема в долларах США в течение 1 часа 
-* volume_1day_usd - сумма объема в долларах США в течение 1 дня 
-* volume_1mth_usd - сумма объема в долларах США в течение 1 дня 
-* price_usd - текущая цена в долларах США
-* history - история курса валюты 
+    * _id - уникальный идентификатор криптовалюты
+    * asset_id - идентификатор криптовалюты в CoinApi
+    * name - полное наименование криптовалюты
+    * type_is_crypto - является ли валюта криптовалютой
+    * data_start - с какой даты начинаются данные
+    * data_end - на какой дате заканчиваются данные
+    * data_quot_start - дата и время первого предложения
+    * data_quot_end - дата и время последнего предложения
+    * data_orderbook_start - дата и время для первой книги заказов
+    * data_orderbook_end - дата и время для последней книги заказов
+    * data_trade_start - дата и время первой сделки
+    * data_trade_end - дата и время первой сделки
+    * data_symbols_count - дата и время последней сделки 
+    * volume_1hrs_usd - сумма объема в долларах США в течение 1 часа 
+    * volume_1day_usd - сумма объема в долларах США в течение 1 дня 
+    * volume_1mth_usd - сумма объема в долларах США в течение 1 дня 
+    * price_usd - текущая цена в долларах США
+    * history - история курса валюты 
 
-    Таблица "history"
+Таблица "history"
     * history_id - уникальный идентификатор истории курса
     * rate - курс валюты
 
-        Таблица "rate"
-        * history_id - идентификатор принадлежности к истории определённой валюты
+Таблица "rate"
+   * history_id - идентификатор принадлежности к истории определённой валюты
         * time - время
         * asset_id_base - идентификатор базового актива обменного курса
         * asset_id_quot - идентификатор актива котировки обменного курса
