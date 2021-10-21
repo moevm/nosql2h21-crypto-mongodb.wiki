@@ -143,6 +143,9 @@ db.currency.find_one({'_id': node})
 db.currency.find_one({'assert_id': node})
 ```
 * Запрос для получения курса валюты по заданному времени:
+```
+currency.find(new Document("history", new Document("date", new Document("$regex", date))))
+```
 # Аналогичная реляционная модель
 ## Графическое представление
 <img src="https://github.com/moevm/nosql2h21-crypto-mongodb/blob/main/DataModelSql.png"> </img>
