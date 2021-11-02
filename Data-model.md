@@ -202,6 +202,7 @@ currency.find(new Document("history", new Document("date", new Document("$regex"
 Средний объем данных для хранения одной криптовалюты V = 3352b.
 
 Формула зависимости объема от количества валют:
+
 N – количество валют 
     * 3352* N B
 
