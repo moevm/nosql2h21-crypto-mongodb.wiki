@@ -206,7 +206,9 @@ currency.find(new Document("history", new Document("date", new Document("$regex"
      * History: 1 * history_id
      * Rate: 100 * history_id
 100 – кол-во историй.
+
 100 * 8 + 1 * 8 = 808 b
+
 808 / 3360 = 0.24
 
 ## Запросы
