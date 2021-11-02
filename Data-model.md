@@ -45,10 +45,9 @@
     * asset_id_base – тип String **V = 5b**
     * asset_id_quote – тип String **V = 5b**
     * rate: Double - тип Double **V = 8b**
+    * history - тип Object. V = (8 + 5 + 5 + 8) * X, где X ~ 100, среднее количество курсов. V = 2400 b
 
-    * rate - тип Object. V = (8 + 5 + 5 + 8) * X, где X ~ 100, среднее количество курсов. V = 2400 b
-
-Средний объем данных для хранения одной криптовалюты V = 2548b.
+Средний объем данных для хранения одной криптовалюты V = 2540b.
 
 
 ## Запросы
@@ -167,14 +166,11 @@ currency.find(new Document("history", new Document("date", new Document("$regex"
 
 Таблица "history"
     * history_id - уникальный идентификатор истории курса
-    * rate - курс валюты
-
-Таблица "rate"
-   * history_id - идентификатор принадлежности к истории определённой валюты
-        * time - время
-        * asset_id_base - идентификатор базового актива обменного курса
-        * asset_id_quot - идентификатор актива котировки обменного курса
-        * rate - курс валюты на заданное время
+    * time - время
+    * asset_id_base - идентификатор базового актива обменного курса
+    * asset_id_quot - идентификатор актива котировки обменного курса
+    * rate - курс валюты на заданное время
+        
 ## Оценка объема
 * Таблица "Currency"
     * _id - тип Int64 **V = 8b**
@@ -194,17 +190,15 @@ currency.find(new Document("history", new Document("date", new Document("$regex"
     * volume_1day_usd - тип Double **V = 8b**
     * volume_1mth_usd - тип Double V = 8b
     * price_usd: Double - тип Double **V = 8b**   
+    * history - тип Object. V = (8 + 8 + 5 + 5 + 8) * X, где X ~ 100, среднее количество курсов. V = 3200b
 * Таблица "History"
     * History_id – уникальный идентификатор узла - тип **Int V = 4b**
-    * rate - тип Object. V = (8 + 8 + 5 + 5 + 8) * X, где X ~ 100, среднее количество курсов. V = 3200b
-* Таблица "Rate"
-    * history_id - тип int64 **V = 8b**
     * time - тип Date **V = 8b**
     * asset_id_base – тип String **V = 5b**
     * asset_id_quote – тип String **V = 5b**
     * rate: Double - тип Double **V = 8b**
 
-Средний объем данных для хранения одной криптовалюты V = 3360b.
+Средний объем данных для хранения одной криптовалюты V = 3352b.
 ## Запросы
 * Запрос на добавление криптовалюты:
 ```
